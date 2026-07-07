@@ -1,0 +1,35 @@
+@use '../scss/variables' as *;
+
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+
+html,
+body.page {
+  max-width: $maxPageWidth;
+  height: 100%;
+  color: $textColor;
+  font-size: $baseFontSize;
+  font-weight: 400;
+  line-height: 1.15;
+  font-family: $baseFontFamily;
+  background: $backgroundColor;
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul,
+ol,
+li,
+blockquote {
+  margin: 0;
+  padding: 0;
+}
