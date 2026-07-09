@@ -1,0 +1,10 @@
+@use '../scss/variables' as *;
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-gap: 1.5rem;
+  max-width: $maxPageWidth;
+  padding: 2.5rem;
+  margin: 0 auto;
+}

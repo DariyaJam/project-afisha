@@ -8,7 +8,6 @@
 
 html,
 body.page {
-  max-width: $maxPageWidth;
   height: 100%;
   color: $textColor;
   font-size: $baseFontSize;
@@ -16,7 +15,7 @@ body.page {
   line-height: 1.15;
   font-family: $baseFontFamily;
   background: $backgroundColor;
-  margin: 0;
+  overflow-x: hidden;
 }
 
 h1,

@@ -1,0 +1,25 @@
+@use '../scss/variables' as *;
+
+.button {
+  cursor: pointer;
+  color: $backgroundColor;
+  font-weight: 500;
+  border: 0;
+  border-radius: 0.8rem;
+  background-color: $textColor;
+  padding: 1rem 2rem;
+  transition: background-color .3s ease;
+
+  &:hover {
+    background-color: $accentColor;
+  }
+
+  &:disabled {
+    cursor: default;
+    opacity: 0.25;
+
+    &:hover {
+      background-color: $textColor;
+    }
+  }
+}

@@ -1,0 +1,41 @@
+@use '../scss/variables' as *;
+
+.card {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  color: $textColor;
+  border: 0;
+  border-radius: 0.8rem;
+  background: $primaryColor;
+  padding: 0;
+  overflow: hidden;
+  transition: background .3s ease;
+
+  &:hover {
+    background: $hoverColor;
+  }
+
+  &:disabled {
+    cursor: default;
+    opacity: 0.25;
+
+    &:hover {
+      background: $primaryColor;
+    }
+  }
+
+  &__active {
+    outline: 1px solid $accentColor;
+  }
+
+  &__image {
+    inline-size: 5.85rem;
+    block-size: 6.15rem;
+  }
+
+  &__text {
+    text-align: left;
+    padding: 0.8rem;
+  }
+}

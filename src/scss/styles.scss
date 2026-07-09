@@ -4,5 +4,11 @@
 @use '../vendor/glyphter';
 
 @use '../common.blocks/page';
+@use '../common.blocks/header';
+@use '../common.blocks/hero';
+@use '../common.blocks/film';
+@use '../common.blocks/button';
+@use '../common.blocks/gallery';
+@use '../common.blocks/card';
 
 @use 'variables' as *;
